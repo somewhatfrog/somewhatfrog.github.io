@@ -5,8 +5,6 @@ https://thunderstore.io/c/valheim/p/MidnightMods/AsyncSave/
 https://thunderstore.io/c/valheim/p/MidnightMods/AutoConnector/
 https://thunderstore.io/c/valheim/p/MidnightMods/ValheimArmory/
 https://thunderstore.io/c/valheim/p/Skarif/BuildOnShip/
-https://thunderstore.io/c/valheim/p/Skarif/ReBallista/
-https://thunderstore.io/c/valheim/p/Skarif/RideOnTroll/
 https://valheim.hexium.gg/mods/Azumatt/AzuAreaRepair
 https://valheim.hexium.gg/mods/Azumatt/AzuAutoStore
 https://valheim.hexium.gg/mods/Azumatt/AzuCraftyBoxes
