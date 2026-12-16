@@ -1,17 +1,17 @@
 
 not yet released custom mods:
 
+AimedIt - Vertical axis autoaim for all creatures.
+BirdBeeBiome - No biome restriction for nests and hives.
 CookingStationUI - Cauldron like behavior for cooking stations.
 EffectKeeper - Keeps effects between sessions.
+Flroofr - Floor pieces count as roof. 
 JustGrass - Draw distance.
 RudderGoBrrr - Paddle Sprint.
 SaveTheBoat - QoL when boat freaks out.
+ShipSeatCargo - Extra cargo under each seat on the boat.
 SkipLogo - Yes.
 SmoothCam - Smooth transition between min/default/max zoom states.
 SwimGoBrrr - Swim Sprint and Diving.
 TheContinue - Jump right into the last session from the main menu.
 TheEmployer - Hire creatures.
-AimedIt - Vertical axis autoaim for all creatures.
-Flroofr - Floor pieces count as roof. 
-BirdBeeBiome - No biome restriction for nests and hives.
-ShipSeatCargo - Extra cargo under each seat on the boat.
