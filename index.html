@@ -82,6 +82,14 @@
                     container.appendChild(document.createElement("br"));
                 });
             });
+        fetch("cmods.txt")
+            .then(res => res.text())
+            .then(text => {
+                const block = document.createElement("div");
+                block.textContent = text;
+                block.style.whiteSpace = "pre-wrap";
+                container.appendChild(block);
+            });
     </script>
 </body>
 </html>

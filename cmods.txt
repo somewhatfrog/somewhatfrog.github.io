@@ -1,0 +1,15 @@
+Not yet released custom mods:
+CookingStationUI - Yes.
+EffectKeeper - Keeps effects between sessions.
+JustGrass - Draw distance.
+RudderGoBrrr - Paddle Sprint.
+SaveTheBoat - QoL when boat freaks out.
+SkipLogo - Yes.
+SmoothCam - Smooth transition between min/default/max zoom states.
+SwimGoBrrr - Swim Sprint and Diving.
+TheContinue - Jump right into the last session from the main menu.
+TheEmployer - Hire creatures.
+AimedIt - Vertical axis autoaim for all creatures.
+Flroofr - Floor pieces count as roof. 
+BirdBeeBiome - No biome restriction for nests and hives.
+ShipSeatCargo - Extra cargo under each seat on the boat.
