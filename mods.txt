@@ -1,4 +1,3 @@
-https://thunderstore.io/c/valheim/p/Balrond/balrond_core_optimizer/
 https://thunderstore.io/c/valheim/p/Balrond/balrond_character_customization/
 https://thunderstore.io/c/valheim/p/MaxFoxGaming/Monster_Level_Up/
 https://thunderstore.io/c/valheim/p/MidnightMods/AchievementEnabler/
@@ -7,10 +6,8 @@ https://thunderstore.io/c/valheim/p/MidnightMods/AutoConnector/
 https://thunderstore.io/c/valheim/p/MidnightMods/ValheimArmory/
 https://thunderstore.io/c/valheim/p/Skarif/BuildOnShip/
 https://valheim.hexium.gg/mods/Azumatt/AzuAreaRepair
-https://valheim.hexium.gg/mods/Azumatt/AzuAutoStore
 https://valheim.hexium.gg/mods/Azumatt/AzuCraftyBoxes
 https://valheim.hexium.gg/mods/Azumatt/AzuWorkbenchTweaks
-https://valheim.hexium.gg/mods/Azumatt/PetPantry
 https://valheim.hexium.gg/mods/Azumatt/Recycle_N_Reclaim
 https://valheim.hexium.gg/mods/Azumatt/SaveCrossbowState
 https://valheim.hexium.gg/mods/denikson/BepInExPack_Valheim
