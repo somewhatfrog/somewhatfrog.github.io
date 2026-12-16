@@ -1,7 +1,7 @@
 
 not yet released custom mods:
 
-CookingStationUI - Caudron like and behavior for cooking stations.
+CookingStationUI - Cauldron like and behavior for cooking stations.
 EffectKeeper - Keeps effects between sessions.
 JustGrass - Draw distance.
 RudderGoBrrr - Paddle Sprint.
